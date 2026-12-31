@@ -18,6 +18,11 @@
 >
 > You trust us enough to use our software. We ask that you trust us to say the truth on this. We need your help. Go out and protest this unnecessary war. Stop the bloodshed. Say "stop the war!"
 
+> [!CAUTION]
+> This package is considered feature-complete, and is now in **security-only** maintenance mode, following a [decision by the Technical Steering Committee](https://github.com/laminas/technical-steering-committee/blob/main/meetings/minutes/2026-12-07-TSC-Minutes.md#move-laminas-psr7bridge-to-security-only-maintenance-mode).
+> If you have a security issue, please [follow our security reporting guidelines](https://getlaminas.org/security/).
+> If you wish to take on the role of maintainer, please [nominate yourself](https://github.com/laminas/technical-steering-committee/issues/new?assignees=&labels=Nomination&template=Maintainer_Nomination.md&title=%5BNOMINATION%5D%5BMAINTAINER%5D%3A+%7Bname+of+person+being+nominated%7D)
+
 Code for converting [PSR-7](http://www.php-fig.org/psr/psr-7/) messages to
 [laminas-http](https://docs.laminas.dev/laminas-http) messages, and vice
 versa.
